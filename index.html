@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e4d4f">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Best Friend 4 U">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Best Friend 4 U — Parenting guide 0–15</title>
+<meta name="claude:search" content="An evidence-based parenting guide app for children from birth to 15, organized by age, with do and avoid lists, evidence grades and clickable research citations. Parents can listen to any page read aloud starting from any sentence, track progress for each child, and print worksheets, games and trackers. Bright sunflower and deep teal design with an illustration of children growing up.">
+<meta name="description" content="Research-backed parenting guides for ages 0–15 with read-aloud, citations and printable worksheets.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top noprint">
+  <div class="wrap top-in">
+    <a class="brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="15" cy="13" r="7" fill="#ff5a3c"/><circle cx="28" cy="19" r="5" fill="#0e4d4f"/><path d="M5 37c0-8 4.5-14 10-14s10 6 10 14z" fill="#ff5a3c"/><path d="M20 37c0-6 3.5-10 8-10s8 4 8 10z" fill="#0e4d4f"/></svg><span>Best Friend 4 U</span></a>
+    <nav class="nav scroll" aria-label="Main">
+      <select id="agesel" aria-label="Age guides"></select>
+      <a href="#activities">Activities</a>
+      <a href="#principles">Principles</a>
+      <a href="#printables">Printables</a>
+      <a href="#library">Books &amp; programs</a>
+      <a href="#myths">Myths</a>
+      <a href="#references">References</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#about">Help</a>
+    </nav>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"><noscript>Please enable JavaScript to use this app.</noscript></main>
+
+<footer class="foot noprint"><div class="wrap"><p>Best Friend 4 U summarizes published research for education. It is not medical advice. Talk to your pediatrician or a qualified professional about your child. Emergency: call your local emergency number (911 / 999 / 112). Crisis lines: US &amp; Canada 988 · UK &amp; Ireland 116 123 · Australia 13 11 14.</p></div></footer>
+
+<div class="player noprint" role="region" aria-label="Read aloud">
+  <div class="p-btns">
+    <button id="p-prev" aria-label="Previous sentence"></button>
+    <button id="p-play" class="main" aria-label="Play"></button>
+    <button id="p-stop" aria-label="Stop"></button>
+    <button id="p-next" aria-label="Next sentence"></button>
+  </div>
+  <p id="p-label" class="p-label" aria-live="polite"></p>
+  <div class="p-opts">
+    <label>Speed <select id="p-rate"><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1">1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select></label>
+    <label class="p-voice">Voice <select id="p-voice"><option>Default</option></select></label>
+    <label class="chk"><input type="checkbox" id="p-follow" checked> Follow</label>
+  </div>
+</div>
+
+<div id="pop" class="pop" hidden role="dialog" aria-label="Source"></div>
+<div id="toast" class="toast" hidden role="status"></div>
+<div id="print-root"></div>
+
+<script src="js/data-refs.js"></script>
+<script src="js/data-core.js"></script>
+<script src="js/data-ages-a.js"></script>
+<script src="js/data-ages-b.js"></script>
+<script src="js/data-acts-a.js"></script>
+<script src="js/data-acts-b.js"></script>
+<script src="js/printables.js"></script>
+<script src="js/tts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "Best Friend 4 U — Parenting guide 0–15",
+  "short_name": "Best Friend 4 U",
+  "description": "Research-backed parenting guides for ages 0–15 with read-aloud, citations and printable worksheets.",
+  "id": "./",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffc83d",
+  "theme_color": "#0e4d4f",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My children", "url": "./index.html#children" },
+    { "name": "Printables", "url": "./index.html#printables" }
+  ]
+}
